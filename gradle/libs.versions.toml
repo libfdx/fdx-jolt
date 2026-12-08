@@ -1,0 +1,12 @@
+[versions]
+extensionRelease = "0.0.1"
+libfdx = "62219e0-SNAPSHOT"
+jjolt = "-SNAPSHOT"
+easyPublishing = "0.1.2"
+
+[plugins]
+easyPublishing = { id = "com.github.xpenatan.easy-publishing", version.ref = "easyPublishing" }
+
+[libraries]
+jjolt-core = { module = "com.github.xpenatan.jJolt:core", version.ref = "jjolt" }
+libfdx-graphics = { module = "io.github.libfdx:graphics", version.ref = "libfdx" }
